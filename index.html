@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Deep Dive</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #0f0f1a;
+            color: white;
+        }
+        h2 {
+            color: #e94560;
+            margin-top: 40px;
+            border-bottom: 2px solid #e94560;
+            padding-bottom: 8px;
+        }
+        .box {
+            background: #1a1a2e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        button {
+            background: #e94560;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 15px;
+        }
+        button:hover { background: #c73652; }
+        input {
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            font-size: 15px;
+            margin-right: 10px;
+            width: 200px;
+        }
+        #output {
+            background: #0a0a15;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+            min-height: 40px;
+            color: #00ff88;
+            font-family: monospace;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h1>⚡ JavaScript Deep Dive</h1>
+
+    <!-- CONCEPT 1 -->
+    <h2>1 — Arrow Functions</h2>
+    <div class="box">
+        <button onclick="runArrow()">Run Arrow Function</button>
+        <div id="arrow-output" class="output-box"></div>
+    </div>
+
+    <!-- CONCEPT 2 -->
+    <h2>2 — Array Methods (map, filter, reduce)</h2>
+    <div class="box">
+        <button onclick="runMap()">map()</button>
+        <button onclick="runFilter()">filter()</button>
+        <button onclick="runReduce()">reduce()</button>
+        <div id="array-output" class="output-box"></div>
+    </div>
+
+    <!-- CONCEPT 3 -->
+    <h2>3 — Destructuring</h2>
+    <div class="box">
+        <button onclick="runDestruct()">Run Destructuring</button>
+        <div id="destruct-output" class="output-box"></div>
+    </div>
+
+    <!-- CONCEPT 4 -->
+    <h2>4 — Promises & Async/Await</h2>
+    <div class="box">
+        <button onclick="runAsync()">Run Async Function</button>
+        <div id="async-output" class="output-box"></div>
+    </div>
+
+    <!-- CONCEPT 5 — MOST IMPORTANT FOR STARTUPS -->
+    <h2>5 — Fetch API (Call Real APIs!)</h2>
+    <div class="box">
+        <button onclick="fetchJoke()">Fetch a Random Joke 😂</button>
+        <button onclick="fetchUser()">Fetch a Random User 👤</button>
+        <div id="fetch-output" class="output-box"></div>
+    </div>
+
+    <!-- CONCEPT 6 -->
+    <h2>6 — Local Storage (Save data in browser)</h2>
+    <div class="box">
+        <input type="text" id="saveInput" placeholder="Type something...">
+        <button onclick="saveData()">💾 Save</button>
+        <button onclick="loadData()">📂 Load</button>
+        <button onclick="clearData()">🗑️ Clear</button>
+        <div id="storage-output" class="output-box"></div>
+    </div>
+
+    <div id="output"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
